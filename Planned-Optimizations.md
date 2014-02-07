@@ -49,9 +49,6 @@
 
 ## Speculative Optimizations
 
-- Shorten IE filter declarations when possible
- - `progid:DXImageTransform.Microsoft.Alpha` -> `alpha`
- - `progid:DXImageTransform.Microsoft.Chroma` -> `chroma`
 - Spaces between @blocks and parentheses
  - `@media (` -> `@media(`
 - Spaces between closing parentheses and next token
