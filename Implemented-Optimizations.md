@@ -8,14 +8,13 @@ This is a mostly-complete list of optimizations that are performed when using th
  - Element names
  - Hex values
  - Pseudo selectors
- - Units
  - Function names
 - Sort multiselectors
 - Alphabetize descriptors (keeping relative order of identical descriptors)
 - `:nth-child(2n+1)` -> `:nth-child(odd)`
-- Convert `rgb()` to hex
-- Convert `rgba()` to `hsla()` (and vise versa) if the opposite is smaller
+- Convert colors to their smallest possible representations
 - #XXYYZZ -> #XYZ
+- Convert most units to their smallest possible representations
 - Collapse dimensional declarations where appropriate
  - `x x [ x[ x]]` -> `x`
  - `x y x y` -> `x y`
