@@ -2,8 +2,6 @@
 
 - `::after` to `:after`, `::before` to `:before`
 - Reorder the components of simple selectors
-- Convert hex to color names when available and smaller
-- Convert color names to hex when smaller
 - Sort adjacent groups of statements by specificity (most specific last)
 - Basic collapsing of `:not(:nth-child(...))`
  - `:not(:nth-child(even))` -> `:nth-child(odd)`
