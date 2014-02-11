@@ -26,6 +26,8 @@ This is a mostly-complete list of optimizations that are performed when using th
 - `font-weight: normal` -> `font-weight: 400` (also for `font`)
 - `font-weight: bold` -> `font-weight: 700` (also for `font`)
 - `none` -> `0` (when possible)
+- Convert hex to color names when available and smaller
+- Convert color names to hex when smaller
 
 ## Deletions
 
