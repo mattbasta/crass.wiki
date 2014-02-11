@@ -6,6 +6,7 @@
 - Basic collapsing of `:not(:nth-child(...))`
  - `:not(:nth-child(even))` -> `:nth-child(odd)`
  - `:not(:nth-child(odd))` -> `:nth-child(even)`
+- `:nth-child(1)` -> `:first-child`
 
 ## Combinations
 
