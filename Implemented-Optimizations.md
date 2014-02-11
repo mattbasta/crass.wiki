@@ -38,6 +38,7 @@ This is a mostly-complete list of optimizations that are performed when using th
 - Combine identical media queries
 - Combine identical @keyframes blocks
 - Combine keyframes within @keyframes blocks that have the same keyframe selector
+- Combine identical statements (into second)
 
 ## Mostly Safe (activate with `--O1`)
 
