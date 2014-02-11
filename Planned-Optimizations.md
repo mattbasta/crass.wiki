@@ -12,7 +12,6 @@
 ## Combinations
 
 - Combine adjacent media blocks that have identical queries
-- Combine identical statements (into second)
 - Combine adjacent statements where one statement contains a subset of the other's declarations and the subset statement's total string length is greater than the length of the other statement's selector's string length
  - `x{a:b;c:d long}y{c:d long}` -> `x{a:b}x,y{c:d long}`
  - `x{c:d long}y{a:b;c:d long}` -> `x,y{c:d long}y{a;b}`
